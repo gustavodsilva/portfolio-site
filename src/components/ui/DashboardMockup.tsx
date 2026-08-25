@@ -27,7 +27,7 @@ export default function DashboardMockup() {
             {[
               { label: 'Clientes', value: '184' },
               { label: 'Atendimentos', value: '32' },
-              { label: 'Pagamentos', value: 'R$ 6.4k' },
+              { label: 'Pagamentos', value: '6.4k' },
             ].map((stat) => (
               <div key={stat.label} className="rounded-lg bg-cloud border border-line px-3 py-3">
                 <p className="font-mono text-[10px] uppercase tracking-wide text-mist">{stat.label}</p>
